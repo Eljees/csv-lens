@@ -1,0 +1,6 @@
+name,email,age,score
+Ada,ada@example.com,31,88
+Lin,lin@example.com,29,91
+Sam,,34,87
+Sam,,34,87
+Outlier,outlier@example.com,99,1000
